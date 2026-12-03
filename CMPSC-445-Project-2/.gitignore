@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Secrets (never commit API keys)
+.env
+.streamlit/secrets.toml
+
+# Note: data/ and models/model.pkl ARE committed on purpose.
+# The hosted app reads them straight from the repo.
