@@ -1,0 +1,9 @@
+# Packages for the hosted app. Streamlit Community Cloud looks for a requirements
+# file at the repo root or next to app.py, so this copy has to live here.
+# Keep scikit-learn on the same version used to train model.pkl, or it may not load.
+pandas>=2.0
+numpy>=1.24
+scikit-learn>=1.3
+joblib>=1.3
+plotly>=5.18
+streamlit>=1.50
