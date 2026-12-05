@@ -15,7 +15,7 @@ A *landslide county* is one with `abs_margin` above 20 points.
 | | Name | Owns |
 | --- | --- | --- |
 | Person A | _name_ | Election data, targets, merge, model training and evaluation |
-| Person B | _name_ | USDA data, feature engineering, web app, hosting, demo video |
+| Person B | Sajed Khan | USDA data, feature engineering, web app, hosting, demo video |
 
 ## Repo map
 
@@ -59,7 +59,7 @@ pip install -r requirements.txt
 | 4 | `python -m src.merge` | A | `data/processed/master.csv` |
 | 5 | `python -m src.train` | A | `models/model.pkl`, `metrics.csv`, `feature_importance.csv` |
 | 6 | `streamlit run app/app.py` | B | the app at http://localhost:8501 |
-| – | `pytest` | both | checks the shared helpers |
+| – | `pytest` | both | tests the helpers, the feature build and the app |
 
 Steps 2 and 3 don't depend on each other, so A and B can work at the same time.
 Every unfinished part is marked `TODO (Person A)` or `TODO (Person B)`; search for it.
@@ -85,8 +85,11 @@ Every unfinished part is marked `TODO (Person A)` or `TODO (Person B)`; search f
 ## Deploying the app
 
 Host on [Streamlit Community Cloud](https://streamlit.io/cloud): connect this repo and set
-the main file to `app/app.py`. The app reads `data/processed/master.csv` and
-`models/model.pkl` from the repo, so commit both after the final training run.
+the main file path to `CMPSC-445-Project-2/app/app.py`. Community Cloud installs packages
+from `app/requirements.txt` (it only looks at the repo root or next to the app file).
+The app reads `data/processed/master.csv`, `models/model.pkl`, `models/feature_importance.csv`
+and `models/metrics.csv` from the repo, so commit all four after the final training run.
+Pin `scikit-learn` in `app/requirements.txt` to the version used for training.
 
 ## Data sources
 
