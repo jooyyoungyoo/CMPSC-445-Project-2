@@ -15,7 +15,7 @@ A *landslide county* is one with `abs_margin` above 20 points.
 | | Name | Owns |
 | --- | --- | --- |
 | Person A | Joo | Election data, targets, merge, model training and evaluation |
-| Person B | Sajed | USDA data, feature engineering, web app, hosting, demo video |
+| Person B | Sajed | USDA data, feature engineering, web app, hosting |
 
 ## Repo map
 
